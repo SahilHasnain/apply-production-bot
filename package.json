@@ -6,10 +6,13 @@
   "description": "Automate filling Google Play Console 'Apply for production' answers for multiple apps",
   "main": "apply.js",
   "scripts": {
-    "start": "node apply.js",
+    "start": "node init && node apply.js",
     "seed": "node apply.js seed",
     "status": "node apply.js status",
-    "fill": "node apply.js fill"
+    "fill": "node apply.js fill",
+    "fill:submit": "node apply.js fill --submit",
+    "fill:review": "node apply.js fill --mode review",
+    "fill:submit:review": "node apply.js fill --submit --mode review"
   },
   "dependencies": {
     "playwright-core": "^1.49.0"
