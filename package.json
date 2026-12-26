@@ -12,7 +12,7 @@
     "fill": "node apply.js fill",
     "fill:submit": "node apply.js fill --submit",
     "fill:review": "node apply.js fill --mode review",
-    "fill:submit:review": "node apply.js fill --submit --mode review"
+    "fill:review:submit": "node apply.js fill --submit --mode review"
   },
   "dependencies": {
     "playwright-core": "^1.49.0"

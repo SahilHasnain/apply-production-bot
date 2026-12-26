@@ -1,6 +1,8 @@
 [
-  { "confirm": true, "package": "com.makkiyyah", "appName": "Addawlatul Makkiyyah", "track": "closed" },
-  { "confirm": true, "package": "com.mustafa", "appName": "The Power of Al-Mustafa", "track": "closed" },
+  { "confirm": false, "package": "com.makkiyyah", "appName": "Addawlatul Makkiyyah", "track": "closed" },
+  { "confirm": false, "package": "com.mustafa", "appName": "The Power of Al-Mustafa", "track": "closed" },
   { "confirm": false, "package": "com.darulkutub", "appName": "Darul Kutub", "track": "closed" },
-  { "confirm": true, "package": "com.dalail", "appName": "Dalailul Khairat", "track": "closed" }
+  { "confirm": false, "package": "com.dalail", "appName": "Dalailul Khairat", "track": "closed" },
+  { "confirm": true, "package": "com.jeeneetcatchup", "appName": "Catch-Up", "track": "closed" },
+  { "confirm": false, "package": "com.lexlaw", "appName": "Law Flashcards: Cases & BNS", "track": "closed" }
 ]

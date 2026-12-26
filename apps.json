@@ -183,14 +183,102 @@
       "appName": "Darul Kutub",
       "track": "closed",
       "answers": {
-        "How did you recruit users for your closed test?": "Invited readers from family, friends, and Islamic-study communities to try Darul Kutub on Android. Asked them to browse the collection, search for books and topics, filter by language, and test reading and returning to recently read books.",
-        "Describe the engagement you received from testers during your closed test": "Testers browsed books, searched titles, authors, and topics, used language filters, and read on their phones. They also checked that recently read books and reading progress were available when they returned to the library.",
-        "Provide a summary of the feedback that you received from testers. Include how you collected the feedback": "Collected feedback through direct messages and conversations. Readers valued a focused Islamic library and simple discovery. They highlighted clear book details, useful search and language filters, comfortable mobile reading, and reliable return-to-reading progress.",
-        "Who is the intended audience of your app?": "Muslims, students, families, and anyone seeking accessible Islamic books in a range of languages. Darul Kutub is designed for readers who want to discover and read Islamic literature from a simple mobile library.",
-        "Describe how your app provides value to users": "Darul Kutub brings Islamic books together in a digital library. Readers can browse the collection, search titles, authors, and topics, filter by language, open books to read, and return to recently read books. Reading activity is stored locally in the browser on the device.",
-        "What changes did you make to your app based on what you learned during your closed test?": "Refined the library discovery experience by improving search and language filtering, making book information easier to scan, and clarifying empty search results. We also checked the mobile reading flow and locally saved recent-reading progress based on tester feedback.",
-        "How did you decide that your app is ready for production?": "We checked the core experience on Android: opening the library, browsing and filtering books, searching for titles and topics, opening books to read, and returning to recently read items. We reviewed tester feedback and addressed usability issues in these flows before preparing the release.",
-        "What did you do differently this time?": "We used a checklist for the full reader journey: finding a book through search or language filters, reading, and returning later. We focused on mobile usability and restored reading progress, then used tester feedback to refine those flows."
+        "How did you recruit users for your closed test?": "Recruited 12 readers (friends, family, and local Islamic-study WhatsApp groups) for the closed track. Shared the Play opt-in link, confirmed each installed Darul Kutub on Android, and asked them to use it over 14 days for browsing, search, reading, and resume.",
+        "Describe the engagement you received from testers during your closed test": "12 testers opted in and used the app across the 14-day closed test on their Android phones. They browsed books, searched titles/authors/topics, filtered by language, read chapters, closed/reopened the app, and confirmed recently-read and progress resume worked.",
+        "Provide a summary of the feedback that you received from testers. Include how you collected the feedback": "Collected via WhatsApp messages and direct calls. Feedback: search should match topics/sections, language filter needed clearer labels, empty search results felt unclear, and some wanted easier return to recently read books. No blocking crashes were reported.",
+        "Who is the intended audience of your app?": "Muslims, students, families, and general readers looking for Islamic books on Android. It suits users who want a simple, ad-free library to discover, read, and return to books in different languages without creating an account.",
+        "Describe how your app provides value to users": "Darul Kutub puts Islamic books in one mobile library. Users can browse, search titles/authors/topics, filter by language, read comfortably with adjustable text settings, and resume recently read books. Reading position and settings stay on-device; no account needed.",
+        "What changes did you make to your app based on what you learned during your closed test?": "Based on tester feedback, we improved search to include section topics, clarified language filter labels, and made empty-results/clear-filter messaging clearer. We also rechecked reading and recent-read/progress restore on Android after reopening.",
+        "How did you decide that your app is ready for production?": "After fixes, 12 testers retested on Android over 14 days: opt-in, install, browse, search, language filter, reading, close/reopen, and resume. Reported usability issues were resolved, no blocking crashes were reported, and core library flows worked consistently.",
+        "What did you do differently this time?": "This closed test used 12 opted-in testers for a full 14-day period with a checklist: install/open, search, language filter, read, reopen, and resume. We tracked feedback in WhatsApp, fixed search/empty-state/filter issues found earlier, then retested the same flows."
+      },
+      "steps": [
+        [
+          "How did you recruit users for your closed test?",
+          "Describe the engagement you received from testers during your closed test",
+          "Provide a summary of the feedback that you received from testers. Include how you collected the feedback"
+        ],
+        [
+          "Who is the intended audience of your app?",
+          "Describe how your app provides value to users"
+        ],
+        [
+          "What changes did you make to your app based on what you learned during your closed test?",
+          "How did you decide that your app is ready for production?"
+        ]
+      ],
+      "mcq": [
+        {
+          "question": "How easy was it to recruit testers for your app?",
+          "options": ["Very difficult", "Difficult", "Neither difficult nor easy", "Easy", "Very easy"],
+          "step": 1,
+          "selection": "Easy"
+        },
+        {
+          "question": "How many installs do you expect your app to have in your first year?",
+          "options": ["0 – 10K", "10K – 100K", "100K – 1M", "1M+"],
+          "step": 2,
+          "selection": "0 – 10K"
+        }
+      ]
+    },
+    {
+      "package": "com.jeeneetcatchup",
+      "appName": "Catch-Up",
+      "track": "closed",
+      "answers": {
+        "How did you recruit users for your closed test?": "Recruited JEE and NEET students from friends, family, and local student groups. Invited them to set an exam date and daily budget, audit chapters, build a catch-up plan, and report issues with triage, daily blocks, and progress.",
+        "Describe the engagement you received from testers during your closed test": "Testers completed audits, set chapter priorities and coverage, reviewed daily catch-up blocks, moved chapters through the recovery ladder, and reflowed their plans. They revisited the app to check saved plans and shared feedback through direct messages.",
+        "Provide a summary of the feedback that you received from testers. Include how you collected the feedback": "Collected feedback through direct messages and conversations with testers. Students liked the capped daily block and clear backlog math. They requested clearer status labels, simpler setup, better review summaries, and more obvious controls for dropping or releasing chapters.",
+        "Who is the intended audience of your app?": "JEE and NEET students who have unfinished chapters and need a realistic way to triage their backlog. It is for students who want to protect current syllabus work, set a daily catch-up limit, and make steady progress without an account.",
+        "Describe how your app provides value to users": "Catch-Up turns an unfinished JEE or NEET syllabus into a manageable daily block. Students audit chapters, set priority and coverage, protect current topics, follow a recovery ladder, and reflow the plan weekly. The plan is private and stored on the device.",
+        "What changes did you make to your app based on what you learned during your closed test?": "Clarified setup and chapter status labels, improved priority and coverage controls, made the capped daily block easier to understand, refined review summaries, and made drop and release actions clearer. We also fixed saved-plan restoration after reopening.",
+        "How did you decide that your app is ready for production?": "Tested the full flow with JEE and NEET sample data: setup, audit, triage, daily blocks, recovery stages, dropping chapters, weekly reflow, review, and reopening the app. We addressed tester-reported usability issues and confirmed that plan data persists locally.",
+        "What did you do differently this time?": "For the latest test we asked JEE and NEET students to use a checklist covering setup, audit, daily blocks, recovery stages, weekly reflow, and reopening the app. We focused on the clearer labels and controls added after earlier feedback and collected responses directly."
+      },
+      "steps": [
+        [
+          "How did you recruit users for your closed test?",
+          "Describe the engagement you received from testers during your closed test",
+          "Provide a summary of the feedback that you received from testers. Include how you collected the feedback"
+        ],
+        [
+          "Who is the intended audience of your app?",
+          "Describe how your app provides value to users"
+        ],
+        [
+          "What changes did you make to your app based on what you learned during your closed test?",
+          "How did you decide that your app is ready for production?"
+        ]
+      ],
+      "mcq": [
+        {
+          "question": "How easy was it to recruit testers for your app?",
+          "options": ["Very difficult", "Difficult", "Neither difficult nor easy", "Easy", "Very easy"],
+          "step": 1,
+          "selection": "Easy"
+        },
+        {
+          "question": "How many installs do you expect your app to have in your first year?",
+          "options": ["0 – 10K", "10K – 100K", "100K – 1M", "1M+"],
+          "step": 2,
+          "selection": "0 – 10K"
+        }
+      ]
+    },
+    {
+      "package": "com.lexlaw",
+      "appName": "Law Flashcards: Cases & BNS",
+      "track": "closed",
+      "answers": {
+        "How did you recruit users for your closed test?": "Recruited law students from friends, family, and local law-study groups. Invited them to review landmark cases, ratios, BNS sections, and maxims, search the deck, try the IPC-to-BNS converter, and report issues with review scheduling and navigation.",
+        "Describe the engagement you received from testers during your closed test": "Testers reviewed cards, revealed answers, graded them Again, Good, or Easy, practiced ahead, searched and filtered the deck, used the IPC-to-BNS converter, and checked streaks and subject statistics. Feedback came through direct messages and study groups.",
+        "Provide a summary of the feedback that you received from testers. Include how you collected the feedback": "Collected feedback through direct messages and law-study groups. Students liked the offline deck, focused recall prompts, converter, and simple review flow. They requested clearer due-card information, better subject filtering, more visible practice-ahead controls, and clearer stats.",
+        "Who is the intended audience of your app?": "Law students preparing for vivas, exams, and moots who need to recall landmark cases, legal ratios, BNS sections, and maxims. It is designed for students who want a focused offline study tool without an account or network connection.",
+        "Describe how your app provides value to users": "Lex Recall uses spaced repetition to drill Principle-to-Case, Case-to-Ratio, Section-to-Subject, and Maxim-to-Meaning connections. It includes a searchable 150-card deck, subject filters, IPC-to-BNS conversion, review grading, streaks, and offline device-local progress.",
+        "What changes did you make to your app based on what you learned during your closed test?": "Clarified due-card and daily-goal information, improved subject filtering and search, made practice-ahead controls more visible, refined review feedback and navigation, and made streak and subject statistics easier to understand after tester feedback.",
+        "How did you decide that your app is ready for production?": "Tested the full offline flow: reviewing due cards, revealing and grading answers, practicing ahead, searching and filtering the deck, converting IPC to BNS sections, viewing statistics, and reopening the app. We fixed usability issues and confirmed local progress persists.",
+        "What did you do differently this time?": "For the latest test we used law students from multiple study groups and a checklist covering review grading, practice ahead, search, subject filters, the IPC-to-BNS converter, statistics, and reopening the app. We focused on the due-card and navigation improvements from earlier feedback."
       },
       "steps": [
         [
